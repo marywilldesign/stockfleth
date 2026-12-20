@@ -44,7 +44,7 @@ a:not(.dl a):hover{font-weight:1000}
 
 /* header */
 header.intro{padding-top:22px;padding-bottom:20px;align-items:end}
-.intro h1{grid-column:1/-1;margin:0;font-family:Stockfleth;font-weight:400;font-variation-settings:"wght" 1000,"wdth" 100;font-size:min(128px,max(56px,9vw),calc((100vw - 32px) / 6.8));line-height:1.25;margin-top:-.2em}
+.intro h1{grid-column:1/-1;margin:0;font-family:Stockfleth;font-weight:400;font-variation-settings:"wght" 1000,"wdth" 100;font-size:min(128px,max(56px,9vw),calc((100vw - 32px) / 6.8));line-height:1.34;margin-top:-.245em}
 .intro .sub{grid-column:1/-1;margin:0;font-size:20px;line-height:25px}
 
 /* controls: label above control, one block per column span */
@@ -112,8 +112,8 @@ input[type=color]{width:36px;height:36px;padding:0;border:1.5px solid var(--fg);
 main.g8{padding-top:22px}
 #stage{grid-column:1/-1;border:1px solid var(--fg);padding:16px 16px 22px;height:60vh;min-height:280px;overflow:auto;margin-bottom:34px;scrollbar-width:thin}
 .line{display:block;width:100%;white-space:pre-wrap;overflow-wrap:anywhere;outline:none;font-family:Stockfleth;
-      /* 1.26: every descender (j, g, p, y, ŋ) and accent sits inside its own line box, so highlighting never clips glyphs */
-      line-height:max(1.26em,calc(1.2em + 12px));font-size:min(12vw,150px);min-height:1.26em;caret-color:var(--fg)}
+      /* 1.34: every descender (j, g, p, y, ŋ) and accent sits inside its own line box, so highlighting never clips glyphs */
+      line-height:max(1.34em,calc(1.2em + 12px));font-size:min(12vw,150px);min-height:1.34em;caret-color:var(--fg)}
 /* affordance: a blinking caret after the text until someone clicks in */
 @keyframes sfblink{50%{opacity:0}}
 #stage:not(:focus) .line:last-child::after{content:"";display:inline-block;width:1px;height:1.25em;margin-left:.04em;
@@ -162,7 +162,7 @@ footer p{margin:0;flex:0 0 auto}   /* each block keeps its natural width, so its
 .cells div.sel{background:var(--fg);color:var(--bg)}.cells div.sel small{color:color-mix(in srgb,var(--bg) 70%,var(--fg))}
 .seg{display:flex}.seg button{flex:1 1 0;min-width:0;padding:0 4px;margin-left:-1px}.seg button:first-child{margin-left:0}
 .seg svg{display:block;margin:auto;stroke:currentColor;stroke-width:1.5;stroke-linecap:butt;fill:none;overflow:visible}
-#tpara{grid-column:3/9;margin:0 0 8px;font-family:Stockfleth;font-size:24px;line-height:max(1.26em,calc(1.15em + 5px));max-width:100%;overflow-wrap:anywhere}
+#tpara{grid-column:3/9;margin:0 0 8px;font-family:Stockfleth;font-size:24px;line-height:max(1.34em,calc(1.15em + 5px));max-width:100%;overflow-wrap:anywhere}
 .nw{white-space:nowrap}
 
 footer .k{font-weight:1000}
